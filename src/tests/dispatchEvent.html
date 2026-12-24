@@ -1,0 +1,18 @@
+<html>
+<script language="JScript">
+ function MouseEventHandler(evt)
+ {
+  if(evt.type == "MouseEvent")
+   {
+    if((evt.clientX ==5) && (evt.clientY ==5))
+      showDialog();
+   }
+ }
+ var htmlDocument =HTMLDOMImplementation.createHTMLDocument("Моя HTML-страница");
+ var textArea = htmlDocument.createElement("TextArea");
+ textArea.addEventListener("MouseEvent", MouseEventHandler ,false);
+ var mouseEvent = DocumentEvent.createEvent("MouseEvent");
+ mouseEvent.initMouseEvent();
+ textArea.dispatchEvent(mouseEvent);
+</script>
+</html>

@@ -1,0 +1,12 @@
+ .Button
+ {
+  border: 2px outset ButtonFace;
+  background-color: ButtonFace;
+  color: ButtonText;
+  cursor: default;
+ }
+
+ .Button.Down
+ {
+  border: 2px inset ButtonFace;
+ }

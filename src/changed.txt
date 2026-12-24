@@ -1,0 +1,10 @@
+
+2008-09-08
+
+* document_body заменён на document.body в файлах:
+   htmlproc\tbase.js
+   htmlproc\menu\tbase.js
+   html\telem.js
+   ajax\tjscript.js
+
+   

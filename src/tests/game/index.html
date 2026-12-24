@@ -1,0 +1,114 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+ <META http-equiv="Content-Type" content="text/html; charset=windows-1251">
+ <script language="Javascript">
+   path_scripts='../../';
+   document.AddFiles=[
+    'tbase.js'  ,
+    'tpole.js'  ,
+    'tfence.js' ,
+    'tplace.js' ,
+    'tlink.js'  ,
+    'trobot.js' ,
+    'tcode.js'
+   ];
+  var res='';
+  var rnd=Math.random();
+  res+='<'+'script src="'
+  res+=path_scripts;
+  res+='all.js';
+  res+='?Rnd='+rnd;
+  res+='"language="Javascript"'+'>';
+  res+='<'+'/script'+'>';
+  document.write(res);
+ </script>
+<!-- <script src="../../all.js?1" language="Javascript"></script>-->
+
+ <style>
+   table{ table-layout: fixed;}
+   th {empty-cell: show}
+ </style>
+ <link rel="stylesheet" type="text/css" href="005.css">
+ <link rel="stylesheet" type="text/css" href="game.css">
+</head>
+<body>
+<br>
+<span id="Debug"></span>
+<div id="HtmlProc" class="prGame" align=center>
+ <a href="#" class="prGameLink" title="#"><span class="prHint">Ссылка на этот лабиринт</span>
+ <div class="prHintText Hide Hint">
+         <p>Эта  подсказка  говорит  о  многом,  даже  о  том, о чём не
+     говорит,  а  так  как не говорит, значит просто не говорит, что
+     говорит ни о чём, в том числе и о том, о чём она говорит!</p>
+ </div></a> &nbsp; &nbsp; &nbsp;
+ <a class="prHint" href="#">Что это</a>
+ <div class="prHintText Hide Hint">
+<p>Есть лабиринт 3 на 3 клетки, стенки могут быть только между клетками, а не на самих клетках. У лабиринта есть обязательно выход.</p>
+<p>Есть тачка, с дистанционным управлением. Находиться она может где угодно в лабиринте.</p>
+<p>Предложить алгоритм, который выведет тачку из лабиринта. Тачка едет вверх/вниз вправо/влево.
+Если упирается в стену - то тачка остаётся на месте. Обратной связи от тачки нет, где она находится не видно.
+Т.е. тачке можно только отдавать команды, ну и будет видно, если она выедет из лабиринта.</p>
+ </div>
+ <div class="prPole" align=center>Поле широкое
+ </div>
+ <form class="prCode">
+
+  MaxSteps: <input class="prHint" type="text" name="MaxSteps" value="1000"> &nbsp;
+ <div class="prHintText Hide Hint">Максимальное число ходов</div>
+  Speed: <input class="prHint" type="text" name="Time" value="100"> &nbsp;
+ <div class="prHintText Hide Hint"><p>Задержка между двумя ходами в миллисекудах</p></div>
+  <input class="prHint" type="submit" name="start" value="Start"> &nbsp;
+ <div class="prHintText Hide Hint">Запускает скрипт</div>
+  <input class="prHint" type="submit" name="stop"  value="Stop"><br>
+ <div class="prHintText Hide Hint">Останавливает скрипт</div>
+  <textarea name="Prg" cols=64 rows=24>
+// Скрипт по умолчанию
+
+// Что бы создать функцию
+function MainFunction(a)
+{
+ this.Go(-1); //GoRight
+ this.Go(0);  //GoUp
+ this.Go(1);  //GoLeft
+ this.Go(2);  //GoDown
+ this.Go(3);  //GoRight
+ this.Go(4);  //GoUp
+ this.Go(a*3);
+}
+
+this.MainFunction=MainFunction;
+
+// Главная функция
+function RoboMain()
+{
+ while(!this.IsEnd())
+  {
+   this.GoRight(); // Влево
+   this.GoLeft();  // Вправо
+   this.GoUp();    // Вверх
+   this.GoDown();  // Вниз
+   var i=0;
+   var sx=this.sx; // Размер поля по горизонтали
+   var sy=this.sy; // Размер поля по вертикали
+   var sz=this.sz; // Размер поля - максимум из предыдущих двух
+   for(var j=0;j&lt;sx+sy;j++)
+    {
+     this.MainFunction(j+i++);
+     this.MainFunction(j-i++);
+     this.MainFunction(j+i++);
+     this.MainFunction(j-i++);
+    }
+  }
+}
+
+  </textarea>
+ </form>
+</div>
+</body>
+ <script language="Javascript">
+  <!--
+   setTimeout(OnLoadManager,10);
+  //-->
+ </script>
+ </html>

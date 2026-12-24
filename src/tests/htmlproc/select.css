@@ -1,0 +1,74 @@
+ .Select
+ {
+  background-color : White;
+  border: 2px inset ButtonFace;
+  height:19px;
+  cursor: default;
+  white-space : nowrap;
+ }
+
+ .Select .Button
+ {
+  padding: 0px 0px 0px 0px;
+  margin: 0px 0px 0px 0px;
+  height:19px;
+  width:17px;
+  background-image: url("arrow.gif") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  afloat: right;
+ }
+
+ .Select .Button.Down
+ {
+  background-image: url("arrowd.gif") !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+ }
+
+ .prSelectList
+ {
+  cursor: default;
+  background: #fff;
+  border: 2px inset ThreeDFace;
+  overflow : auto;
+  white-space : nowrap;
+ }
+
+ .prSelOption
+ {
+  white-space : nowrap;
+ }
+
+ .prSelGroupLabel
+ {
+  white-space : nowrap;
+  font-weight : bolder;
+ }
+
+ .prSelGroup
+ {
+  padding-left : 10px;
+ }
+
+ .prSelectList .Selected
+ {
+  background: #00c;
+  color: #fff;
+ }
+
+ .prSelectList .Hover
+ {
+  background: #006;
+  color: #fff;
+ }
+
+ .ns .Select{
+   position: relative;
+   top:0px;
+ }
+
+ .ns .Select table div{
+   position: relative;
+   top:-3px;
+ }

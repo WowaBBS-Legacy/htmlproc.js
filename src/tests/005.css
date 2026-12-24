@@ -1,0 +1,67 @@
+ div.hr
+ {
+  margin:2pt 7px;
+  margin:3pt 7px !important;
+  padding:0;
+  height:0;
+  border-bottom:1px solid red;
+  font-size:0;
+ }
+
+ div.prHItem
+ {
+  display: inline;
+ }
+
+ .AInLine
+ {
+  display: inline;
+ }
+
+ .Float
+ {
+  opacity: 0.8;
+  background: #6F6F6F;
+  position:absolute;
+  a-position:relative;
+  width:;
+  z-index:1;
+  filter: progid:DXImageTransform.Microsoft.Shadow(color="#FF00FF", Direction=135, Strength=5);
+ }
+
+ .Hint
+ {
+  opacity: 0.8;
+  background: #6F6F6F;
+  position:absolute;
+  z-index:99;
+  filter: progid:DXImageTransform.Microsoft.Shadow(color="#FF0000", Direction=135, Strength=5);
+ }
+
+ div
+ {
+ }
+
+
+ .prItem  ,
+ .prVItem ,
+ .prHItem ,
+ .prMenu
+ {
+  background-color : Gray;
+ }
+
+ .prItem.Hover  ,
+ .prVItem.Hover ,
+ .prHItem.Hover
+ {
+  background-color : Blue;
+ }
+
+ .prItem.Selected,
+ .prVItem.Selected,
+ .prHItem.Selected
+ {
+  color : White;
+ }
+

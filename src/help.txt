@@ -1,0 +1,12 @@
+clientWidth
+clientHeigth - Видимая часть
+
+offsetLeft
+offsetTop    - Смещение относительно педыдущего элемента
+offsetWidth
+offsetHeigth - Видимая часть вместе со скролом
+
+scrollLeft
+scrollTop    - Смещение прокрутки
+scrollWidth
+scrollHeigth - Полный размер

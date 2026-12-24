@@ -1,0 +1,48 @@
+ .prFence
+ {
+   font-size:1px;
+   background: #CCC;
+ }
+
+ .prNode
+ {
+   font-size:1px;
+   background: #888;
+ }
+
+ /**/
+ .prFence .Hover
+ {
+   background: #CDC;
+ }
+
+ .prGame .prFence.Block .Hover
+ {
+   background: #8A8;
+ }
+
+ .prGame .prFence.Block
+ {
+   background: #888;
+ }
+
+ .prGame .prHover
+ {
+   width:100%;
+   height:100%;
+   left : 0px;
+   top : 0px;
+
+   margin: 0px;
+   padding: 0px;
+   border: none;
+
+   aposition: relative;
+   aoverflow : hidden;
+
+ }
+
+ .Robot
+ {
+   background : url(robot.png) no-repeat center;
+ }

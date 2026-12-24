@@ -1,0 +1,27 @@
+# Legacy archive: keep original bytes and line endings untouched.
+* -text
+
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.ico binary
+*.bmp binary
+*.webp binary
+*.pdf binary
+*.doc binary
+*.xls binary
+*.zip binary
+*.7z binary
+*.rar binary
+*.exe binary
+*.dll binary
+*.so binary
+*.swf binary
+*.psd binary
+*.fla binary
+*.cdr binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary

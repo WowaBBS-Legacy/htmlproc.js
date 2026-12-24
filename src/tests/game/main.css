@@ -1,0 +1,121 @@
+INPUT.LoginUser{
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 11px;
+   font-weight: normal;
+   color: #000000;
+   border: 1px solid #000066;
+   margin-bottom:3px;
+   padding-left:3px;
+   width:100px;
+}
+
+INPUT.LoginPwd{
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 11px;
+   font-weight: normal;
+   color: #000000;
+   border: 1px solid #000066;
+   margin-bottom:3px;
+   padding-left:3px;
+   width:100px;
+}
+
+INPUT.LoginEntr{
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 11px;
+   font-weight: normal;
+   color: #000000;
+   border: 1px solid #000066;
+   margin-bottom:3px;
+   padding-left:3px;
+   width:50px;
+}
+
+.menu{
+ filter:DropShadow(Color=#00007F, OffX=3, OffY=3, Positive=1);
+}
+
+.MenuLnk{
+ acolor: #FFFFFF;
+ color: #000000;
+ font-weight: bold;
+ font-size: 13px;
+}
+
+.MenuLnk > a.MenuLnk{
+ font-family: Verdana, Arial, Helvetica, sans-serif;
+ font-size: 13px;
+ font-weight: bold;
+ color: #FFFFFF;
+ acolor: #000000;
+ atext-decoration: underline;
+ text-decoration: none
+}
+
+.MenuLnk > a.MenuLnk:hover{
+ font-family: Verdana, Arial, Helvetica, sans-serif;
+ font-size: 13px;
+ font-weight: bold;
+ color: #CCCCCC;
+ atext-decoration: underline;
+ text-decoration: none
+}
+
+.smenu >a.menu:hover{
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 13px;
+   font-weight: bold;
+   color: #FFFFFF;
+   text-decoration: none
+}
+
+.menu a.menu:hover{
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 13px;
+   font-weight: bold;
+   color: #FFFFFF;
+   text-decoration: none
+}
+
+/* unvisited link */
+.menu A:link {
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 13px;
+   font-weight: bold;
+   color: #FFFFFF;
+   text-decoration: none;
+   atext-decoration: underline;
+}
+
+/* visited links */
+.menu A:visited {
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 13px;
+   font-weight: bold;
+   color: #FFFFFF;
+   text-decoration: none;
+}
+
+/* active links */
+.menu A:active {
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 13px;
+   font-weight: bold;
+   color: #000000;
+   text-decoration: none;
+}
+
+/* active links */
+.menu A:hover {
+   font-family: Verdana, Arial, Helvetica, sans-serif;
+   font-size: 13px;
+   font-weight: bold;
+   acolor: #000000;
+   color: #FFFFFF;
+   atext-decoration: underline;
+   text-decoration: none;
+}
+
+dtable {
+  filter:DropShadow(Color=#0000FF, OffX=3, OffY=3, Positive=1)
+}

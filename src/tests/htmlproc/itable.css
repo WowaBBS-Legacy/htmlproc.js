@@ -1,0 +1,48 @@
+ table.inlineblock
+ {
+  display: inline;
+  aposition: relative;
+  border: 0px none;
+  margin: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;
+  border-spacing:0px;
+  font-family : Default;
+  font-size : 100%;
+  font-style : normal;
+  font-variant : normal;
+  font-weight : normal;
+  height : auto;
+  letter-spacing : normal;
+  line-height : normal;
+  vertical-align : middle;
+  white-space : nowrap;
+ }
+
+ .op table.inlineblock
+ {
+  display: inline-table;
+ }
+
+ .ns table.inlineblock
+ {
+  aposition: relative;
+  display: inline;
+ }
+
+ table.inlineblock tr
+ {
+  border: 0px none;
+  margin: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;
+  left: 0px;
+  top: 0px;
+ }
+
+ table.inlineblock tr td
+ {
+  border: 0px none;
+  margin: 0px 0px 0px 0px;
+  padding: 0px 0px 0px 0px;
+  left: 0px;
+  top: 0px;
+ }

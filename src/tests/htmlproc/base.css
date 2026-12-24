@@ -1,0 +1,33 @@
+ .Hide
+ {
+  visibility:hidden;
+  display:none;
+ }
+
+ .Float
+ {
+  opacity: 0.9;
+  position:absolute;
+ }
+
+ .prHintText
+ {
+  opacity: 0.8;
+  position:absolute;
+ }
+
+ .prHint
+ {
+  cursor:help;
+ }
+
+ .prMove
+ {
+  cursor:move;
+ }
+
+ .prSize
+ {
+  cursor:se-resize;
+ }
+
